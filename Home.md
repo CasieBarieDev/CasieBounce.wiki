@@ -1,5 +1,3 @@
-# Welcome!
-
 This is the wiki page of CasieBounce. Here you can find the basic information of the plugin.  
   
 * For more support join the [Discord](https://discord.gg/ZptCBHeHyg).  
