@@ -12,8 +12,9 @@ _Type: Boolean_
 When true you will not get bounced when you crouch.
 ***
 ## `FallDamage: `
-_Type: Boolean_  
-When true you will take falldamage.
+_Type: String_  
+If you take falldamage.  
+Use 'DISABLED', 'ENABLED' or 'REDUCED'.
 ## `DeathMessage: `
 _Type: String_  
 The death message. (Color codes supported)  
