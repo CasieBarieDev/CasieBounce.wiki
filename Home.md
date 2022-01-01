@@ -1,1 +1,1 @@
-# The wiki is moved to: [CasieBarie Dev](https://sites.google.com/view/casiebariedev/homepage)
+# The wiki is moved to: [CasieBarie Dev](https://www.casiebariedev.ga/plugins/casiebounce)
